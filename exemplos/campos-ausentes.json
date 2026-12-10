@@ -1,0 +1,91 @@
+{
+  "perfil": {
+    "nome": "Teste <script>alert('nome')</script>",
+    "titulo": "<img src=x onerror=alert(1)>",
+    "resumo": "Texto com <b>tags</b> que devem aparecer como texto.",
+    "foto": {
+      "src": "img/nao-existe.png",
+      "alt": "Foto quebrada (deve ser escondida)"
+    }
+  },
+  "contatos": [
+    {
+      "tipo": "email",
+      "valor": "teste@example.com"
+    },
+    {
+      "tipo": "site",
+      "valor": "javascript:alert(1)",
+      "rotulo": "Link perigoso (deve ser descartado)"
+    },
+    {
+      "tipo": "desconhecido",
+      "valor": "Tipo desconhecido vira texto"
+    },
+    {
+      "valor": "sem tipo"
+    },
+    "isto não é um objeto"
+  ],
+  "redes": [
+    {
+      "rede": "github",
+      "url": "JaVaScRiPt:alert(2)",
+      "rotulo": "Rede perigosa"
+    },
+    {
+      "rede": "inventada",
+      "url": "https://example.com/outra",
+      "rotulo": "Rede sem ícone próprio"
+    },
+    {
+      "rede": "linkedin"
+    }
+  ],
+  "experiencias": [
+    {
+      "cargo": "Sem data de fim",
+      "empresa": "Empresa A",
+      "inicio": "2020"
+    },
+    {
+      "cargo": "Sem empresa e sem datas"
+    },
+    {
+      "empresa": "Sem cargo (deve ser ignorado)"
+    },
+    {
+      "cargo": "Tecnologias como texto",
+      "empresa": "Empresa B",
+      "tecnologias": "deveria ser lista"
+    }
+  ],
+  "projetos": "isto deveria ser uma lista",
+  "habilidades": [
+    {
+      "grupo": "Grupo vazio",
+      "itens": []
+    },
+    {
+      "itens": [
+        "Sem nome de grupo"
+      ]
+    }
+  ],
+  "formacao": [],
+  "idiomas": [
+    {
+      "idioma": "Português"
+    }
+  ],
+  "certificacoes": [
+    {
+      "nome": "Certificação sem emissor nem data"
+    }
+  ],
+  "adicionais": [
+    {
+      "titulo": "Sem itens"
+    }
+  ]
+}
