@@ -1,0 +1,28 @@
+{
+  "perfil": {
+    "nome": "Seu Nome",
+    "titulo": "Sua profissão",
+    "localizacao": "Sua cidade, País",
+    "resumo": "Escreva aqui um resumo curto sobre você e sua experiência."
+  },
+  "contatos": [
+    { "tipo": "email", "valor": "seu.email@example.com" }
+  ],
+  "redes": [
+    { "rede": "linkedin", "url": "https://example.com/seu-perfil", "rotulo": "LinkedIn" }
+  ],
+  "experiencias": [
+    {
+      "cargo": "Seu cargo",
+      "empresa": "Nome da empresa",
+      "inicio": "jan/2020",
+      "descricao": "O que você faz ou fez nesse trabalho."
+    }
+  ],
+  "habilidades": [
+    { "grupo": "Principais", "itens": ["Habilidade 1", "Habilidade 2"] }
+  ],
+  "formacao": [
+    { "curso": "Nome do curso", "instituicao": "Nome da instituição", "inicio": "2015", "fim": "2019" }
+  ]
+}

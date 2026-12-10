@@ -1,115 +1,114 @@
 {
-    "nome": "Gurjão Junior",
-    "cargo": "Engenharia de software",
-    "sobre": "Desenvolvedor Front-end, pensa em soluções meramente técnicas, sempre tentando enxergar além das tecnologias, construindo pensamentos e soluções com foco em outros aspectos. Interfaces com usabilidade, acessibilidade e performance são apenas alguns deles. Profissional capaz de trabalhar diretamente com tecnologia no front-end e no back-end de batalha, codificando interfaces para aplicativos e websites, e ao mesmo tempo capacitado para projetar experiências satisfatórias aos usuários.",
-    "contato": {
-        "email": "gurjao@gmail.com",
-        "cel": "+55 91 98136-8896",
-        "cidade": "Belém, Pará, Brasil",
-        "perfil": {
-                "linkedin": "/gurjao",
-                "skype": "/gurjaojr"
-            }
+  "meta": {
+    "idioma": "pt-BR",
+    "tituloPagina": "Alex Exemplo – Desenvolvedor(a) Front-end",
+    "descricao": "Currículo de demonstração do template: experiência, projetos, habilidades e formação de uma pessoa fictícia."
+  },
+  "perfil": {
+    "nome": "Alex Exemplo",
+    "titulo": "Desenvolvedor(a) Front-end",
+    "foto": {
+      "src": "img/avatar.svg",
+      "alt": "Foto de Alex Exemplo"
     },
-    "experiencia": [
-        {
-            "empresa": "Sim;paul",
-            "periodo": "Nov/2020 - até hoje",
-            "cargo": "Front-end developer",
-            "resumo": "No time de front-end da plataforma de investimentos da corretora digital, utilizamos as stacks: NodeJs, Angular, PostgreSQL, Flutter."
-        },
-        {
-            "empresa": "SEFA-PA",
-            "periodo": "Ago/2017 - Set/2019",
-            "cargo": "Analista de sistemas",
-            "resumo": "Atuando na equipe de projetos, criando aplicações utilizando padrão MVC, em projetos de APIs/REST durante a implementação da Arquitetura Orientada a Serviços (SOA) dentro da SEFA (Secrtetaria da Fazenda do Estado do Pará), fazendo uso de JAVA com framework Spring no back-end e Angular no front-end e bibliotecas como Material Design. Servidor weblogic e Git como controle de versionamento."
-        },
-        {
-            "empresa": "Stefanini IT Solutions",
-            "periodo": "Jun/2009 - Jun/2017",
-            "cargo": "Desenvolvedor Web",
-            "resumo": "Na Fábrica de Software, responsável pela elaboração, desenvolvimento e implementação do Front-end dos sistemas do qual a empresa presta serviço. Desenvolvidos em JAVA, .NET, PHP e etc, com frameworks como Struts, JSF, Angular e mais, utilizando o HTML, CSS e JavaScript e fazendo uso de bibliotecas como jQquery, Bootstrap e outras. Manuseio nas IDE’s mais utilizadas no mercado e SVN, CVS, Tortoise, para controle de versão. Gerenciado por ferramentas como Project, Planner e Mantis para o feedback das tarefas. Acompanhado de metodologia ágil SCRUM."
-        }
-    ],
-    "formacao": [
-        {
-            "graduacao": "Engenharia da Computação",
-            "periodo": "2002 - 2007",
-            "instituicao": "IESAM - Instituto de ensino superior da amazônia"
-        },
-        {
-            "graduacao": "Design",
-            "periodo": "2002 - 2003",
-            "instituicao": "UEPA - Universidade Estadual do Pará"
-        }
-    ],
-    "curso": [
-        {
-            "instituicao": "Alura",
-            "nome": ["Design UI/UX", "Front-end", "Back-end", "Produtividade"]
-        }
-    ],
-    "habilidade": [
-        {
-            "nome": "Html", 
-            "score": "10"
-        },
-        {
-            "nome": "CSS/SCSS/SASS", 
-            "score": "10"
-        },
-        {
-            "nome": "Javascript", 
-            "score": "10"
-        },
-        {
-            "nome": "jQuery/Bootstrap", 
-            "score": "10"
-        },
-        {
-            "nome": "Angular 2+", 
-            "score": "10"
-        },
-        {
-            "nome": "Java/Spring", 
-            "score": "10"
-        },
-        {
-            "nome": "C#/.NET", 
-            "score": "10"
-        },
-        {
-            "nome": "Hibernate/JPA", 
-            "score": "10"
-        },
-        {
-            "nome": "SQL/MongoDB", 
-            "score": "10"
-        },
-        {
-            "nome": "Node", 
-            "score": "10"
-        },
-        {
-            "nome": "JBoss/Weblogic", 
-            "score": "10"
-        },
-        {
-            "nome": "Git (Github, Gitlab, CodeCommit)", 
-            "score": "10"
-        }
-    ],
-    "idioma": [
-        {
-            "nome": "Português",
-            "score":4
-        },
-        {
-            "nome": "Inglês",
-            "score":4
-        }
-    ],
-    "personalidade": ["Competência", "Criatividade", "Sinceridade", "Resiliência", "Liderança"],
-    "agradecimento": "Caso queria tirar duvidas sobre mim e sobre minhas qualificações, fique à vontade para entrar em contato.",
-    "autor": "Gurjão Jr."
+    "localizacao": "Cidade Exemplo, Brasil",
+    "resumo": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.",
+      "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+    ]
+  },
+  "contatos": [
+    { "tipo": "email", "valor": "alex@example.com" },
+    { "tipo": "telefone", "valor": "+55 00 00000-0000" },
+    { "tipo": "site", "valor": "https://example.com", "rotulo": "example.com" }
+  ],
+  "redes": [
+    { "rede": "linkedin", "url": "https://example.com/linkedin", "rotulo": "LinkedIn" },
+    { "rede": "github", "url": "https://example.com/github", "rotulo": "GitHub" }
+  ],
+  "experiencias": [
+    {
+      "cargo": "Desenvolvedor(a) Front-end Sênior",
+      "empresa": "Empresa Fictícia Ltda.",
+      "url": "https://example.com",
+      "local": "Remoto",
+      "inicio": "mar/2022",
+      "descricao": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id ligula porta felis euismod semper.",
+      "destaques": [
+        "Curabitur blandit tempus porttitor, nullam quis risus eget urna mollis ornare.",
+        "Maecenas faucibus mollis interdum, aenean lacinia bibendum nulla sed consectetur.",
+        "Cras mattis consectetur purus sit amet fermentum."
+      ],
+      "tecnologias": ["HTML5", "CSS3", "JavaScript", "Acessibilidade"]
+    },
+    {
+      "cargo": "Desenvolvedor(a) Web Pleno",
+      "empresa": "Agência Exemplo",
+      "local": "Cidade Exemplo",
+      "inicio": "jan/2019",
+      "fim": "fev/2022",
+      "descricao": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "destaques": [
+        "Excepteur sint occaecat cupidatat non proident.",
+        "Sunt in culpa qui officia deserunt mollit anim id est laborum."
+      ],
+      "tecnologias": ["JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "cargo": "Estagiário(a) de Desenvolvimento",
+      "empresa": "Startup Lorem",
+      "inicio": "jul/2017",
+      "fim": "dez/2018",
+      "descricao": "Nulla vitae elit libero, a pharetra augue. Etiam porta sem malesuada magna mollis euismod."
+    }
+  ],
+  "projetos": [
+    {
+      "nome": "Projeto Lorem",
+      "descricao": "Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "url": "https://example.com/projeto-lorem",
+      "repositorio": "https://example.com/projeto-lorem/codigo",
+      "tecnologias": ["HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "nome": "Biblioteca Ipsum",
+      "descricao": "Aenean eu leo quam, pellentesque ornare sem lacinia quam venenatis vestibulum.",
+      "repositorio": "https://example.com/biblioteca-ipsum",
+      "tecnologias": ["JavaScript", "Testes"]
+    }
+  ],
+  "habilidades": [
+    { "grupo": "Front-end", "itens": ["HTML5 semântico", "CSS3", "JavaScript (ES5)", "Responsividade", "Acessibilidade (WCAG)"] },
+    { "grupo": "Back-end", "itens": ["Node.js", "PHP", "APIs REST"] },
+    { "grupo": "Dados", "itens": ["SQL", "MySQL", "PostgreSQL"] },
+    { "grupo": "Ferramentas", "itens": ["Git", "Figma", "DevTools"] }
+  ],
+  "formacao": [
+    {
+      "curso": "Bacharelado em Lorem Ipsum",
+      "instituicao": "Universidade Exemplo",
+      "inicio": "2014",
+      "fim": "2018"
+    },
+    {
+      "curso": "Técnico em Dolor Sit",
+      "instituicao": "Escola Técnica Fictícia",
+      "inicio": "2012",
+      "fim": "2013",
+      "descricao": "Praesent commodo cursus magna, vel scelerisque nisl consectetur et."
+    }
+  ],
+  "certificacoes": [
+    { "nome": "Certificação Fictícia em Acessibilidade Web", "emissor": "Instituto Exemplo", "data": "2023", "url": "https://example.com/certificado" },
+    { "nome": "Curso Lorem de JavaScript", "emissor": "Escola Online Exemplo", "data": "2021" }
+  ],
+  "idiomas": [
+    { "idioma": "Português", "nivel": "Nativo" },
+    { "idioma": "Inglês", "nivel": "Avançado" },
+    { "idioma": "Espanhol", "nivel": "Intermediário" }
+  ],
+  "adicionais": [
+    { "titulo": "Voluntariado", "itens": ["Mentoria fictícia em comunidade de tecnologia (2020 – atual)."] },
+    { "titulo": "Palestras", "itens": ["Lorem ipsum: acessibilidade sem frameworks — Evento Exemplo, 2024."] }
+  ]
 }
