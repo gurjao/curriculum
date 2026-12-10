@@ -1,0 +1,203 @@
+/*
+ * Estilos de impressão e "Salvar como PDF".
+ * Carregado só na impressão (media="print" no index.html) e aplicado
+ * por cima de css/estilo.css.
+ */
+
+@page {
+	size: A4;
+	margin: 14mm 15mm;
+}
+
+body {
+	border-top: 0;
+	font-size: 10pt;
+	line-height: 1.45;
+	color: #000000;
+	background: #ffffff;
+}
+
+/* Elementos que só fazem sentido na tela. */
+.pular,
+.barra,
+.status,
+noscript {
+	display: none !important;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Endereços impressos depois dos links, para quem lê o papel. */
+.conteudo a[href^="http"]::after,
+.contato__link[href^="http"]::after {
+	content: " (" attr(href) ")";
+	font-size: 0.85em;
+	font-weight: 400;
+	color: #333333;
+	overflow-wrap: anywhere;
+}
+
+/* Cabeçalho compacto, sem fundo. */
+.cabecalho {
+	background: none;
+	border-bottom: 2px solid #0b5cad;
+	-webkit-print-color-adjust: exact;
+	print-color-adjust: exact;
+}
+
+.cabecalho__conteudo {
+	flex-direction: row;
+	gap: 6mm;
+	padding: 0 0 4mm;
+	text-align: left;
+}
+
+.cabecalho__foto {
+	width: 24mm;
+	height: 24mm;
+	border: 0;
+	box-shadow: none;
+}
+
+.cabecalho__nome {
+	font-size: 20pt;
+}
+
+.cabecalho__titulo {
+	font-size: 12pt;
+}
+
+.contatos {
+	justify-content: flex-start;
+	gap: 0 6mm;
+	margin-top: 2mm;
+}
+
+.contato__link,
+.contato__texto {
+	min-height: 0;
+	color: #000000;
+}
+
+.conteudo {
+	max-width: none;
+	padding: 0;
+}
+
+.secao {
+	padding-top: 4.5mm;
+}
+
+.secao__titulo {
+	margin-bottom: 3mm;
+	padding-bottom: 1mm;
+	font-size: 10.5pt;
+	break-after: avoid;
+	page-break-after: avoid;
+}
+
+.secao__titulo::after {
+	display: none;
+}
+
+/* Nenhum item partido entre duas páginas. */
+.item,
+.cartao,
+.grupo,
+.idioma,
+.adicional,
+.secao--resumo p {
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+
+.item + .item {
+	margin-top: 3mm;
+}
+
+.item__descricao,
+.item__destaques,
+.item .tags {
+	margin-top: 1mm;
+}
+
+.secao--resumo p + p {
+	margin-top: 1.5mm;
+}
+
+.item__titulo,
+.cartao__titulo {
+	font-size: 10.5pt;
+}
+
+.item__periodo {
+	font-size: 9pt;
+	color: #333333;
+}
+
+.item__subtitulo,
+.idioma__nivel {
+	color: #333333;
+}
+
+.linha-do-tempo {
+	margin-left: 0;
+	padding-left: 0;
+	border-left: 0;
+}
+
+.item::before {
+	display: none;
+}
+
+.tag {
+	padding: 0 2mm;
+	border: 0.5pt solid #999999;
+	background: none;
+	color: #000000;
+	font-size: 8.5pt;
+}
+
+.cartoes {
+	grid-template-columns: repeat(2, 1fr);
+	gap: 4mm;
+}
+
+.cartao {
+	gap: 1.5mm;
+	padding: 3mm;
+	border-color: #bbbbbb;
+	box-shadow: none;
+}
+
+.link-icone .icone,
+.cartao__imagem {
+	display: none;
+}
+
+.link-icone {
+	font-weight: 400;
+	font-size: 9pt;
+}
+
+.grupos {
+	grid-template-columns: repeat(2, 1fr);
+	gap: 3mm 6mm;
+}
+
+.idiomas {
+	grid-template-columns: repeat(3, 1fr);
+	gap: 0 6mm;
+}
+
+.idioma {
+	padding: 1mm 0;
+}
+
+.aviso {
+	border: 1px solid #000000;
+	background: none;
+}
