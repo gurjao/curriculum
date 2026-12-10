@@ -489,7 +489,7 @@
                 }
                 cartao = el("li", "cartao");
                 if (ehObjeto(r.imagem)) {
-                    adicionarImagem(cartao, r.imagem, "cartao__imagem");
+                    adicionarImagem(cartao, r.imagem, "cartao__imagem", true);
                 }
                 cartao.appendChild(el("h3", "cartao__titulo", r.nome));
                 if (ehTexto(r.descricao)) {
@@ -598,7 +598,7 @@
     }
 
     /* Insere uma imagem; se ela não carregar, é removida sem deixar buraco. */
-    function adicionarImagem(destino, imagem, classe) {
+    function adicionarImagem(destino, imagem, classe, adiarCarregamento) {
         var src = urlSegura(imagem.src);
         var elemento;
         if (!src) {
@@ -606,7 +606,9 @@
         }
         elemento = el("img", classe);
         elemento.setAttribute("alt", ehTexto(imagem.alt) ? imagem.alt : "");
-        elemento.setAttribute("loading", "lazy");
+        if (adiarCarregamento) {
+            elemento.setAttribute("loading", "lazy");
+        }
         elemento.addEventListener("error", function () {
             avisar("Imagem não encontrada: " + src);
             if (elemento.parentNode) {
@@ -625,7 +627,7 @@
         var contatos = el("ul", "contatos");
 
         if (ehObjeto(perfil.foto)) {
-            adicionarImagem(conteudo, perfil.foto, "cabecalho__foto");
+            adicionarImagem(conteudo, perfil.foto, "cabecalho__foto", false);
         }
         identidade.appendChild(el("h1", "cabecalho__nome", perfil.nome));
         if (ehTexto(perfil.titulo)) {
